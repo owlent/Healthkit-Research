@@ -1,0 +1,2 @@
+# VS Code Jupyter 2025.9.1 does not render ipywidgets 8.1.9 correctly.
+ipywidgets==8.1.8

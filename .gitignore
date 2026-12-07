@@ -1,0 +1,9 @@
+.venv/
+.ipython-test/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+export.zip
+inputs/
+outputs/
+aggregate_demo/outputs/
